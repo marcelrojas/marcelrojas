@@ -15,7 +15,7 @@
 
 Just having fun while learning new technologies
 
-Checkout (my LinkedIn)[https://www.linkedin.com/in/whyismarcel/] or (my website)[https://marcelrojas.net]
+Checkout [my LinkedIn](https://www.linkedin.com/in/whyismarcel/) or [my website](https://marcelrojas.net)
 
 **Stack:** Astro, Remix, SvelteKit / Svelte, React / Python, Kotlin, Go, Ruby / C, CPP, Rust
 

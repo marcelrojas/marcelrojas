@@ -11,10 +11,13 @@
   ·
   <a href="https://marcelrojas.net/services/#how-i-work">How I Work</a>
 </nav>
-
 **UI/UX Designer, Front-end Engineer, Open-source Maker** | Administrator
 
-**Stack:** Astro, Remix, SvelteKit / Svelte, React / Python, Kotlin, Go, Ruby / C, CPP, Rust.
+Just having fun while learning new technologies
+
+Checkout (my LinkedIn)[https://www.linkedin.com/in/whyismarcel/] or (my website)[https://marcelrojas.net]
+
+**Stack:** Astro, Remix, SvelteKit / Svelte, React / Python, Kotlin, Go, Ruby / C, CPP, Rust
 
 [Hire me on Contra](https://contra.com/marcelrojas/)
 
